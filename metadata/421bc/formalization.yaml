@@ -90,8 +90,12 @@ status:
   sorry_in_definitions: 0
   axioms: []
   main_results:
-    - "WrittenOnTheWallII.GraphConjecture421b.conjecture421b"
-    - "WrittenOnTheWallII.GraphConjecture421c.conjecture421c"
+    - declaration: "WrittenOnTheWallII.GraphConjecture421b.conjecture421b"
+      file: "WOWII421bc/Solution.lean"
+      comparator_config: "comparator-421bc.json"
+    - declaration: "WrittenOnTheWallII.GraphConjecture421c.conjecture421c"
+      file: "WOWII421bc/Solution.lean"
+      comparator_config: "comparator-421bc.json"
 
 automation:
   methods:
@@ -110,10 +114,11 @@ automation:
       prompting_notes: "Prove or refute open Written on the Wall II conjectures, then formalize the result in Lean."
   spend_usd: "not tracked"
   notes: >-
-    Antonio Manrique de Lara Martín directed the work and takes responsibility for
-    it. Claude (Anthropic) produced the proof, the manuscript and the Lean code;
-    a separate Claude review pass checked the statements and the proof. The proof
-    is checked by Lean.
+    Antonio Manrique de Lara Martín directed the work and decided to publish it.
+    Claude (Anthropic) produced the proof, the manuscript and the Lean code; a
+    separate Claude review pass checked the statements and the proof. The proof is
+    checked by Lean's kernel. The author is responsible for correcting any errors,
+    but has not verified every step at a specialist's level.
 
 fidelity:
   divergences: >-

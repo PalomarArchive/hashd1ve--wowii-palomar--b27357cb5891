@@ -86,10 +86,11 @@ related_formalizations:
       compared theorems here have the same names and statements, and the
       definitions of independent domination, residue and triangle counts are
       copied from Formal Conjectures (Apache-2.0).
-  - id: "https://doi.org/10.5281/zenodo.24559666"
+  - id: "https://doi.org/10.5281/zenodo.24907989"
     relationship: other
     note: >-
-      Earlier version of this proof by the same author, written against Formal
+      Earlier version of this proof (Zenodo record, version 2; its Lean files are
+      unchanged from version 1, 10.5281/zenodo.24559666), written against Formal
       Conjectures on Lean 4.33.1. This repository ports it to a standalone Mathlib
       project on Lean 4.35.0. The proof changes are confined to the evaluation of
       the Havel–Hakimi residue of the witness, which no longer reduces by decide
@@ -111,9 +112,11 @@ automation:
       models: ["Claude (Anthropic)"]
       framework: "Claude Code"
       tool_setup: >-
-        Claude wrote the Lean formalization and the manuscript and checked the
-        counterexample with independent Python code. A later Claude session
-        (Claude Opus 5.5) ported the Lean proof to this standalone project.
+        Claude did the computer searches, wrote the Lean formalization and
+        drafted the manuscript. Separate Claude sessions confirmed the
+        counterexample with independently written programs. A later Claude
+        session (Claude Opus 5.5) ported the Lean proof to this standalone
+        project.
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
@@ -121,10 +124,11 @@ automation:
       prompting_notes: "Verify and formalize counterexamples to Written on the Wall II conjectures."
   spend_usd: "not tracked"
   notes: >-
-    Antonio Manrique de Lara Martín directed the work, reviewed the statement, the
-    counterexample and the Lean code, and takes responsibility for it. Claude
-    (Anthropic) assisted with the formalization, the Lean proof and the
-    manuscript. The proof is checked by Lean.
+    Antonio Manrique de Lara Martín directed the work and decided to publish it.
+    Claude (Anthropic) did the searches, wrote the Lean formalization and the Lean
+    proof, and drafted the manuscript. The disproof is checked by Lean's kernel.
+    The author is responsible for correcting any errors, but has not verified every
+    step at a specialist's level.
 
 fidelity:
   divergences: >-
@@ -136,12 +140,14 @@ fidelity:
     minimum, follows from n > 3.
 
 review:
-  status: "author-verified"
-  reviewers: []
+  status: "agent-reviewed"
+  reviewers:
+    - "Claude (Anthropic), separate sessions"
   notes: >-
-    The author checked the statements, the counterexample and the Lean code. The
-    Lean statements were also reviewed for fidelity to the source and approved in
-    Formal Conjectures pull request 8315. No independent human expert review.
+    Separate Claude sessions confirmed the counterexample with independently
+    written programs. The Lean statements were also reviewed for fidelity to the
+    source and approved in Formal Conjectures pull request 8315. No human expert
+    has reviewed the proof; the disproof is checked by Lean's kernel.
 
 alignment:
   namespace: "WrittenOnTheWallII.GraphConjecture431a"
